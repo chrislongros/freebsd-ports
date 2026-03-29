@@ -1,0 +1,3 @@
+A DBI-compatible interface to ODBC databases. Provides a consistent
+interface to any database with an ODBC driver, using the nanodbc C++
+library internally for ODBC connectivity.
