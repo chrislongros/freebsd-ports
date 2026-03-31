@@ -1,0 +1,3 @@
+Biome is a fast formatter, linter, and more for JavaScript, TypeScript,
+JSX, TSX, JSON, CSS, and GraphQL. It is designed as a drop-in replacement
+for Prettier and ESLint, delivering 7-100x faster performance.
