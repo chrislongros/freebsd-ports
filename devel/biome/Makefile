@@ -394,8 +394,6 @@ CARGO_CRATES=	addr2line-0.25.1 \
 		thiserror-impl-1.0.63 \
 		thiserror-impl-2.0.17 \
 		thread_local-1.1.9 \
-		tikv-jemalloc-sys-0.6.1+5.3.0-1-ge13ca993e8ccb9ba9847cc330696e02839f328f7 \
-		tikv-jemallocator-0.6.1 \
 		time-0.3.47 \
 		time-core-0.1.8 \
 		time-macros-0.2.27 \
@@ -552,6 +550,11 @@ CARGO_CRATES=	addr2line-0.25.1 \
 		zerovec-derive-0.10.3 \
 		zerovec-derive-0.11.1 \
 		zmij-1.0.2
+
+post-patch:
+	@${REINPLACE_CMD} '/tikv-jemallocator/d' ${WRKSRC}/Cargo.toml
+	@${FIND} ${WRKSRC}/crates -name Cargo.toml -exec \
+		${REINPLACE_CMD} '/tikv-jemallocator/d' {} +
 
 post-install:
 	${STRIP_CMD} ${STAGEDIR}${PREFIX}/bin/biome

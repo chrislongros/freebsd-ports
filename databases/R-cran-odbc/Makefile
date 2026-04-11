@@ -18,6 +18,15 @@ RUN_DEPENDS=	R-cran-bit64>0:devel/R-cran-bit64 \
 		R-cran-lifecycle>0:devel/R-cran-lifecycle \
 		R-cran-Rcpp>=0.12.11:devel/R-cran-Rcpp \
 		R-cran-rlang>=1.1.0:devel/R-cran-rlang
+TEST_DEPENDS=	R-cran-covr>0:devel/R-cran-covr \
+		R-cran-httr2>0:www/R-cran-httr2 \
+		R-cran-knitr>0:print/R-cran-knitr \
+		R-cran-magrittr>0:devel/R-cran-magrittr \
+		R-cran-rmarkdown>0:textproc/R-cran-rmarkdown \
+		R-cran-RSQLite>0:databases/R-cran-RSQLite \
+		R-cran-testthat>=3.0.0:devel/R-cran-testthat \
+		R-cran-tibble>0:devel/R-cran-tibble \
+		R-cran-withr>0:devel/R-cran-withr
 
 USES=		cran:auto-plist,compiles gmake
 
